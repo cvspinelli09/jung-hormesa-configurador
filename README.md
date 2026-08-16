@@ -1,36 +1,34 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Configurador de Soluções Jung-Hormesa
 
-## Getting Started
+Configurador público (sem login) que conduz um diagnóstico de 6 etapas e recomenda famílias de
+soluções industriais Jung-Hormesa. Ver [CLAUDE.md](CLAUDE.md) para o guia prático e `docs/` para
+a documentação completa da Fase 1.
 
-First, run the development server:
+## Executar localmente
 
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Abra [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Scripts
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+```bash
+npm run dev          # servidor de desenvolvimento
+npm run build         # build de produção
+npm run start          # servidor de produção (após build)
+npm run lint            # ESLint
+npm run typecheck        # tsc --noEmit
+npm run test               # Vitest (unit + component)
+npm run test:e2e            # Playwright (fluxo principal, builda e sobe um servidor de produção)
+npm run format                # Prettier (write)
+```
 
-## Learn More
+## Documentação
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [CLAUDE.md](CLAUDE.md) — guia prático para trabalhar neste repositório.
+- [docs/02_escopo_mvp.md](docs/02_escopo_mvp.md) — o que está e o que não está na Fase 1.
+- [docs/11_criterios_de_aceite.md](docs/11_criterios_de_aceite.md) — checklist de aceite.
+- [docs/archive/phase0-v1/](docs/archive/phase0-v1/) — arquitetura anterior, descartada (histórico, não é especificação ativa).

@@ -1,0 +1,24 @@
+# 11 — Critérios de Aceite (Fase 1)
+
+- [ ] Repositório organizado, sem projeto aninhado
+- [ ] `docs/archive/phase0-v1` preservado
+- [ ] `CLAUDE.md` criado/atualizado
+- [ ] App executa localmente (`npm run dev`)
+- [ ] TypeScript estrito ativo
+- [ ] Todas as 9 páginas + not-found existem e navegam sem links quebrados
+- [ ] Diagnóstico com 6 etapas, avançar/voltar/editar
+- [ ] Resultado aparece antes de qualquer solicitação de contato
+- [ ] Recomendador determinístico (mesma entrada → mesma saída)
+- [ ] Solução principal + até 3 complementares exibidas
+- [ ] Contato apenas demonstrativo (sem envio real)
+- [ ] Conteúdo centralizado (`src/content`, `src/data`), não hardcoded em componentes
+- [ ] Schemas Zod validam os dados em dev
+- [ ] Interface responsiva (mobile e desktop)
+- [ ] Estados vazio e de erro tratados (`/resultado` sem diagnóstico, slug inexistente)
+- [ ] Sem login, banco de dados, Supabase, IA ou analytics externo
+- [ ] Nenhuma informação técnica inventada
+- [ ] `npm run lint` passa
+- [ ] `npm run typecheck` passa
+- [ ] `npm run test` passa
+- [ ] `npm run build` passa
+- [ ] Documentação atualizada
