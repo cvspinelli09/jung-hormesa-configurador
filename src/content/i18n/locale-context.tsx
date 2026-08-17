@@ -28,8 +28,11 @@ export function LocaleProvider({ children }: { children: ReactNode }) {
   const [locale, setLocaleState] = useState<Locale>('pt');
 
   useEffect(() => {
+    // Sincronização única com um sistema externo (localStorage) na montagem — não pode ser lida
+    // durante o render no servidor, então o valor salvo só pode ser aplicado aqui.
     const stored = window.localStorage.getItem(STORAGE_KEY);
     if (stored === 'pt' || stored === 'en') {
+      // eslint-disable-next-line react-hooks/set-state-in-effect
       setLocaleState(stored);
     }
   }, []);

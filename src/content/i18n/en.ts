@@ -21,9 +21,12 @@ export const en = {
         'Explore technologies, compare alternatives and refine your requirements to reach a preliminary technical configuration.',
       ctaPrimary: 'Explore solutions',
       ctaSecondary: 'View technologies',
+      trustLine: 'Technical pre-selection • Documented data • Final engineering review',
     },
     doors: {
       title: 'How do you want to start?',
+      subtitle: 'Start from the point that best describes your need.',
+      startLabel: 'Get started →',
       items: [
         {
           id: 'problema',
@@ -53,16 +56,16 @@ export const en = {
       ],
     },
     technologies: {
-      title: 'Technologies available in the Beta',
-      cta: 'Explore technology',
+      eyebrow: 'BETA PORTFOLIO',
+      title: 'Explore the technologies',
+      subtitle: 'See applications, documented configurations and technical pre-selection possibilities.',
+      cta: 'Explore technology →',
     },
     trust: {
-      title: 'What this configurator is — and isn’t yet',
-      body: [
-        'The tool generates pre-selections and preliminary configurations from the available technical documentation.',
-        'Final sizing always depends on a technical evaluation of the customer’s application.',
-        'The technical data shown comes from available Jung-Hormesa documentation — when something isn’t documented, that is shown explicitly, not estimated.',
-      ],
+      title: 'A technical pre-selection, not a final sizing',
+      description:
+        'The tool generates pre-selections and preliminary configurations from the available technical documentation. Final sizing always depends on a technical evaluation of the customer’s application — when something isn’t documented, that is shown explicitly, not estimated.',
+      items: ['Documented data', 'Preliminary configuration', 'Final engineering review'],
     },
   },
   modes: {

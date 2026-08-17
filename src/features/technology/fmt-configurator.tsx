@@ -19,7 +19,7 @@ const SELECT_CLASS =
 export function FmtConfigurator() {
   const t = useT();
   const technology = getTechnologyById('torre-fmt');
-  const capacityMatrix = technology?.capacityMatrix ?? [];
+  const capacityMatrix = useMemo(() => technology?.capacityMatrix ?? [], [technology]);
 
   const [variant, setVariant] = useState<ConstructionVariant | ''>('');
   const [fusao, setFusao] = useState<number | ''>('');
