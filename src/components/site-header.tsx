@@ -6,7 +6,9 @@ import { useState } from 'react';
 
 import { Container } from '@/components/container';
 import { Button } from '@/components/ui/button';
+import { LanguageSwitcher } from '@/components/language-switcher';
 import { brandName } from '@/content/copy';
+import { useT } from '@/content/i18n/locale-context';
 
 const NAV_LINKS = [
   { href: '/', label: 'Início' },
@@ -19,10 +21,11 @@ const NAV_LINKS = [
 
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
+  const t = useT();
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
-      <Container className="flex h-16 items-center justify-between">
+      <Container className="flex h-16 items-center justify-between gap-4">
         <Link href="/" className="text-lg font-bold tracking-tight text-primary">
           {brandName}
         </Link>
@@ -37,19 +40,29 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
+          <Link
+            href="/explorar"
+            className="text-sm font-medium text-primary transition-colors hover:text-primary/80"
+          >
+            {t.header.exploreLink}
+          </Link>
         </nav>
 
-        <Button
-          type="button"
-          variant="ghost"
-          size="icon"
-          className="md:hidden"
-          aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
-          aria-expanded={menuOpen}
-          onClick={() => setMenuOpen((open) => !open)}
-        >
-          {menuOpen ? <X /> : <Menu />}
-        </Button>
+        <div className="ml-auto flex items-center gap-2 md:ml-0">
+          <LanguageSwitcher className="hidden gap-1 md:flex" />
+
+          <Button
+            type="button"
+            variant="ghost"
+            size="icon"
+            className="md:hidden"
+            aria-label={menuOpen ? 'Fechar menu' : 'Abrir menu'}
+            aria-expanded={menuOpen}
+            onClick={() => setMenuOpen((open) => !open)}
+          >
+            {menuOpen ? <X /> : <Menu />}
+          </Button>
+        </div>
       </Container>
 
       {menuOpen ? (
@@ -68,6 +81,14 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
+            <Link
+              href="/explorar"
+              onClick={() => setMenuOpen(false)}
+              className="rounded-md px-2 py-3 text-sm font-medium text-primary hover:bg-muted"
+            >
+              {t.header.exploreLink}
+            </Link>
+            <LanguageSwitcher className="flex gap-1 px-2 py-2" />
           </Container>
         </nav>
       ) : null}

@@ -1,0 +1,212 @@
+// Dicionário PT-BR do Beta v1 (configurador exploratório: /explorar, /tecnologias/[slug]).
+// Escopo deliberadamente limitado a essas rotas + header — o fluxo legado (/diagnostico,
+// /resultado, /solucoes, src/content/copy.ts) permanece só PT-BR, fora deste dicionário.
+
+export const pt = {
+  common: {
+    yes: 'Sim',
+    no: 'Não',
+  },
+  header: {
+    exploreLink: 'Explorar (Beta)',
+    languageLabel: 'Idioma',
+    switchToEn: 'English',
+    switchToPt: 'Português',
+  },
+  home: {
+    hero: {
+      title: 'Encontre a solução certa para o seu processo de fundição',
+      subtitle:
+        'Explore tecnologias, compare alternativas e refine sua necessidade até chegar a uma configuração técnica preliminar.',
+      ctaPrimary: 'Explorar soluções',
+      ctaSecondary: 'Ver tecnologias',
+    },
+    doors: {
+      title: 'Como você quer começar?',
+      items: [
+        {
+          id: 'problema',
+          title: 'Tenho um problema para resolver',
+          description: 'Descreva o que está acontecendo e veja tecnologias relacionadas.',
+        },
+        {
+          id: 'processo',
+          title: 'Conheço meu processo',
+          description: 'Vá direto às tecnologias organizadas por processo e aplicação.',
+        },
+        {
+          id: 'tecnologias',
+          title: 'Quero explorar tecnologias',
+          description: 'Veja todas as famílias de tecnologia disponíveis no Beta.',
+        },
+        {
+          id: 'solucao',
+          title: 'Quero uma solução completa',
+          description: 'Explore as tecnologias do Beta e, se preferir, as famílias de solução completas do fluxo atual.',
+        },
+        {
+          id: 'comparar',
+          title: 'Quero comparar com o que uso hoje',
+          description: 'Veja onde já existe comparação documentada entre tecnologias.',
+        },
+      ],
+    },
+    technologies: {
+      title: 'Tecnologias disponíveis no Beta',
+      cta: 'Explorar tecnologia',
+    },
+    trust: {
+      title: 'O que este configurador é — e o que ainda não é',
+      body: [
+        'A ferramenta gera pré-seleções e configurações preliminares a partir da documentação técnica disponível.',
+        'O dimensionamento final depende sempre de uma avaliação técnica da aplicação do cliente.',
+        'Os dados técnicos apresentados vêm da documentação Jung-Hormesa disponível — quando algo não está documentado, isso é mostrado explicitamente, não estimado.',
+      ],
+    },
+  },
+  modes: {
+    problema: {
+      title: 'Conte o problema que você quer resolver',
+      body: 'Ainda não temos um diagnóstico adaptativo neste Beta — mas você pode explorar as tecnologias abaixo e identificar qual se relaciona com o seu problema. Se preferir um fluxo guiado por perguntas, o diagnóstico atual continua disponível separadamente.',
+      legacyLinkLabel: 'Abrir diagnóstico guiado (PT)',
+    },
+    processo: {
+      title: 'Explore por processo',
+      body: 'Veja as tecnologias abaixo e escolha a que corresponde ao seu processo de fusão, manutenção ou dosagem.',
+    },
+    tecnologias: {
+      title: 'Todas as tecnologias do Beta',
+      body: 'Estas são as famílias de tecnologia já cobertas nesta primeira versão.',
+    },
+    solucao: {
+      title: 'Solução completa',
+      body: 'Explore as tecnologias do Beta abaixo. Para ver as famílias de solução mais amplas já publicadas, o catálogo de soluções atual continua disponível separadamente.',
+      legacyLinkLabel: 'Ver famílias de soluções (PT)',
+    },
+    comparar: {
+      title: 'Comparar com o que você usa hoje',
+      body: 'Comparações só aparecem aqui quando existe evidência documentada específica — não criamos comparações genéricas entre tecnologias sem essa base. Hoje, o único cenário comparativo documentado é entre Indução Coreless e Channel.',
+      highlightLabel: 'Ver comparação documentada: Indução Coreless × Channel',
+    },
+  },
+  technologyCatalog: {
+    sto: {
+      name: 'STO / STOTHERM',
+      tagline: 'Forno de espera e manutenção de alumínio líquido',
+      mainApplication: 'Manutenção de temperatura de alumínio já fundido, sem parar a produção',
+    },
+    fc: {
+      name: 'FC',
+      tagline: 'Forno a cadinho (crucible furnace)',
+      mainApplication: 'Fusão/espera flexível em cadinho, estacionário ou basculante',
+    },
+    thermdos: {
+      name: 'Thermdos',
+      tagline: 'Forno dosador para HPDC e fundição por gravidade',
+      mainApplication: 'Dosagem automática de metal líquido para máquina de fundição',
+    },
+    reverberatorios: {
+      name: 'Fornos Revérberos',
+      tagline: 'HORSC (soleira seca) e SH / HOR-SSSH (soleira úmida)',
+      mainApplication: 'Fusão e manutenção de alumínio em uma única unidade',
+    },
+    'torre-fmt': {
+      name: 'Forno Torre FMT',
+      tagline: 'Shaft melting furnace de grande volume',
+      mainApplication: 'Fusão e manutenção de grande volume de alumínio',
+    },
+    inducao: {
+      name: 'Indução',
+      tagline: 'Coreless (sem núcleo) e Channel (canal)',
+      mainApplication: 'Fusão elétrica por indução, com controle metalúrgico',
+    },
+  },
+  technologyPage: {
+    backToList: 'Voltar às tecnologias',
+    sections: {
+      whatIsIt: 'O que é',
+      applications: 'Para quais aplicações',
+      howItWorks: 'Como funciona',
+      benefits: 'Benefícios documentados',
+      compatibleMetals: 'Metais / processos compatíveis',
+      modelsCapacities: 'Modelos e capacidades',
+      variants: 'Variantes',
+      optionsAccessories: 'Opções e acessórios',
+      comparisons: 'Comparações contextuais',
+      interactiveArea: 'Pré-configuração',
+      preliminaryResult: 'Resultado preliminar',
+    },
+    noModelsDocumented:
+      'Nenhum modelo ou capacidade específica está documentado para esta tecnologia até o momento. O dimensionamento depende de avaliação técnica direta.',
+    dataGapsTitle: 'Lacunas de documentação conhecidas',
+    selectMetalPrompt: 'Selecione o metal do seu processo',
+    selectCapacityPrompt: 'Capacidade aproximada de interesse',
+    unknownOption: 'Ainda não sei',
+  },
+  fmt: {
+    heroTitle: 'Forno Torre FMT',
+    fusionRateLabel: 'Taxa de fusão',
+    holdingCapacityLabel: 'Capacidade de manutenção',
+    variantLabel: 'Variante construtiva',
+    variantTilting: 'Basculante (tilting)',
+    variantStatic: 'Estática (static)',
+    dischargeLabel: 'Retirada do metal',
+    sideWellLabel: 'Side Well (módulo opcional)',
+    sideWellDescription: 'Vórtex para fusão de cavacos e adição de elementos de liga — acessório opcional da linha.',
+    transferPumpLabel: 'Sistema de bomba de transferência',
+    transferPumpUnavailable: 'Disponível apenas quando a variante é estática e o Side Well está selecionado.',
+    summaryTitle: 'Resumo da configuração',
+    selectCombination: 'Selecione uma combinação',
+  },
+  compatibility: {
+    documented: {
+      title: 'Configuração documentada',
+      matrixOnly: 'Combinação documentada na matriz de capacidade FMT (dimensões físicas confirmadas).',
+      withDatasheet: 'Combinação documentada na matriz FMT, com ficha técnica comercial completa (potência, consumo, rendimento).',
+      note: 'Isto indica profundidade de documentação — não é, por si só, uma avaliação de adequação ao seu processo.',
+    },
+    application: {
+      title: 'Compatibilidade da aplicação',
+      needMoreInfo: 'Precisa de mais informações',
+      likely: 'Compatibilidade provável',
+      high: 'Compatibilidade alta',
+      note: 'Este Beta ainda não coleta dados suficientes do seu processo (liga, carga, temperatura, regime) para avaliar a aplicação — por isso esta dimensão parte de "precisa de mais informações", mesmo quando a configuração está bem documentada.',
+    },
+    whatWeStillNeedToKnowTitle: 'O que ainda precisamos saber',
+    whatWeStillNeedToKnow: [
+      'Liga a ser processada',
+      'Composição da carga (lingotes, sucata, retorno)',
+      'Percentual de cavaco/retorno na carga',
+      'Temperatura necessária no processo',
+      'Regime de produção (turnos, continuidade)',
+      'Utilidades disponíveis na planta',
+      'Integração com equipamentos existentes',
+    ],
+    notDocumented: 'Não documentado na fonte disponível',
+    notInformed: 'Ainda não informado por você',
+    notApplicable: 'Não aplicável a esta variante',
+  },
+  cta: {
+    requestReview: 'Solicitar avaliação da aplicação',
+    sendProcessData: 'Enviar dados do processo',
+    requestQuote: 'Pedir orçamento preliminar',
+  },
+  emptyStates: {
+    noTechnologyFound: 'Tecnologia não encontrada nesta versão do Beta.',
+  },
+} as const;
+
+/**
+ * Generaliza os literais de string do dicionário PT (inferidos via `as const`, necessário para
+ * que `technologyCatalog` seja indexável por `keyof Dictionary['technologyCatalog']`) para
+ * `string` comum — sem isso, `en.ts` não poderia satisfazer o tipo com seu próprio texto.
+ */
+type DeepString<T> = T extends string
+  ? string
+  : T extends readonly (infer U)[]
+    ? readonly DeepString<U>[]
+    : T extends object
+      ? { [K in keyof T]: DeepString<T[K]> }
+      : T;
+
+export type Dictionary = DeepString<typeof pt>;

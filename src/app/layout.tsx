@@ -4,6 +4,7 @@ import { Geist, Geist_Mono } from 'next/font/google';
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
 import { DiagnosticProvider } from '@/features/diagnostic/diagnostic-context';
+import { LocaleProvider } from '@/content/i18n/locale-context';
 
 import './globals.css';
 
@@ -27,11 +28,13 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
   return (
     <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
       <body className="flex min-h-full flex-col bg-background text-foreground">
-        <DiagnosticProvider>
-          <SiteHeader />
-          <main className="flex-1">{children}</main>
-          <SiteFooter />
-        </DiagnosticProvider>
+        <LocaleProvider>
+          <DiagnosticProvider>
+            <SiteHeader />
+            <main className="flex-1">{children}</main>
+            <SiteFooter />
+          </DiagnosticProvider>
+        </LocaleProvider>
       </body>
     </html>
   );
