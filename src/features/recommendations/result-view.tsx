@@ -30,7 +30,7 @@ export function ResultView() {
       <div className="mx-auto flex max-w-md flex-col items-center gap-4 py-24 text-center">
         <h1 className="text-2xl font-bold text-foreground">{resultadoVazio.titulo}</h1>
         <p className="text-muted-foreground">{resultadoVazio.descricao}</p>
-        <Button render={<Link href="/diagnostico">{resultadoVazio.cta}</Link>} />
+        <Button nativeButton={false} render={<Link href="/diagnostico">{resultadoVazio.cta}</Link>} />
       </div>
     );
   }
@@ -80,11 +80,15 @@ export function ResultView() {
       <p className="rounded-md bg-muted p-4 text-sm text-muted-foreground">{resultado.avisoPreliminar}</p>
 
       <div className="flex flex-wrap gap-3">
-        <Button variant="outline" render={<Link href="/diagnostico">Alterar respostas</Link>} />
+        <Button
+          variant="outline"
+          nativeButton={false}
+          render={<Link href="/diagnostico">Alterar respostas</Link>}
+        />
         <Button variant="ghost" type="button" onClick={handleRestart}>
           Reiniciar
         </Button>
-        <Button render={<Link href="/contato">Falar com a equipe</Link>} />
+        <Button nativeButton={false} render={<Link href="/contato">Falar com a equipe</Link>} />
       </div>
     </div>
   );

@@ -99,8 +99,12 @@ export default async function SolucaoDetailPage({ params }: { params: Promise<Pa
       <p className="rounded-md bg-muted p-4 text-sm text-muted-foreground">{solution.aviso}</p>
 
       <div className="flex flex-wrap gap-3">
-        <Button render={<Link href="/contato">Falar com a equipe</Link>} />
-        <Button variant="outline" render={<Link href="/solucoes">Ver todas as soluções</Link>} />
+        <Button nativeButton={false} render={<Link href="/contato">Falar com a equipe</Link>} />
+        <Button
+          variant="outline"
+          nativeButton={false}
+          render={<Link href="/solucoes">Ver todas as soluções</Link>}
+        />
       </div>
     </Container>
   );

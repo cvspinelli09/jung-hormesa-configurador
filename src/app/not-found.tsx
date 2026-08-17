@@ -9,7 +9,7 @@ export default function NotFound() {
     <Container className="flex max-w-md flex-col items-center gap-4 py-24 text-center">
       <h1 className="text-2xl font-bold text-foreground">{naoEncontrado.titulo}</h1>
       <p className="text-muted-foreground">{naoEncontrado.descricao}</p>
-      <Button render={<Link href="/">{naoEncontrado.cta}</Link>} />
+      <Button nativeButton={false} render={<Link href="/">{naoEncontrado.cta}</Link>} />
     </Container>
   );
 }

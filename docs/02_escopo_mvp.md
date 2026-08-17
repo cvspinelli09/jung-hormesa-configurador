@@ -17,8 +17,13 @@ monorepo/microsserviços/infraestrutura distribuída · deploy · domínio de pr
 
 ## Fases seguintes (não iniciar agora)
 
-- Fase 2+: integrações reais (envio de formulário, CRM, catálogo de conteúdo maior, possível
-  motor técnico mais detalhado) — decisões adiadas até a Fase 1 ser validada.
+- Fase 2: arquitetura aprovada em `12_configurador_adaptativo.md` (Configurador Adaptativo V1) —
+  experiência de exploração não linear, motor de recomendação generalizado, páginas de tecnologia
+  semi-interativas. Implementação de código aguarda autorização explícita, etapa por etapa,
+  começando pela Fundação de Dados.
+- Fase 2+: integrações reais (envio de formulário, armazenamento de lead, GA4/GTM, CRM) —
+  autorizadas conceitualmente dentro da Fase 2, mas com implementação adiada até a experiência
+  adaptativa principal estar validada (ver `12_configurador_adaptativo.md`, Etapa 0).
 
 ## Critérios de aceite
 

@@ -45,6 +45,7 @@ export function SolutionMatchCard({
         <Button
           variant="outline"
           size="sm"
+          nativeButton={false}
           render={<Link href={`/solucoes/${match.solution.slug}`}>Ver solução</Link>}
         />
       </CardContent>

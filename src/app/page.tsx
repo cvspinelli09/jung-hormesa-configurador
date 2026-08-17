@@ -25,6 +25,7 @@ export default function HomePage() {
           <Button
             size="lg"
             className="h-11 px-6 text-base"
+            nativeButton={false}
             render={<Link href="/diagnostico">{home.cta}</Link>}
           />
         </Container>
