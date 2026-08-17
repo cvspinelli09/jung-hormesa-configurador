@@ -27,7 +27,7 @@ export function TechnologyGrid() {
             const asset = getTechnologyVisualAsset(family.slug);
 
             return (
-              <Link key={family.slug} href={`/tecnologias/${family.slug}`}>
+              <Link key={family.slug} href={`/tecnologias/${family.slug}`} className="no-underline">
                 <article className="group overflow-hidden rounded-xl border border-slate-200 bg-white transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
                   <div className="relative aspect-[16/9] overflow-hidden bg-slate-100">
                     {asset ? (

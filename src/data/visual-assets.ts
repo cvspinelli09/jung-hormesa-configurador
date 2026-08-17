@@ -2,10 +2,6 @@
  * Mapa de assets visuais reais do acervo Jung-Hormesa usados no Beta v1 (`/explorar`).
  * Cada entrada aponta para um arquivo copiado para `public/images/technologies/` e registra a
  * origem local exata, para auditoria — nenhuma imagem é genérica/stock.
- *
- * `inducao` não tem entrada: nenhuma foto/render seguramente identificável de Indução
- * Coreless/Channel foi localizada no acervo (`material/FORNO INDUÇÃO` só tem PDFs, sem imagem
- * solta) — o card usa um preenchimento decorativo (CSS), não uma imagem incorreta.
  */
 export type TechnologyVisualAsset = {
   src: string;
@@ -46,6 +42,11 @@ export const technologyVisualAssets: Partial<Record<string, TechnologyVisualAsse
     src: '/images/technologies/torre-fmt.jpg',
     alt: 'Render técnico do conjunto Forno Torre FMT',
     sourcePath: 'HORMESA - JUNG/material/FORNO TORRE/750-1500 FMT/750-1500.jpg',
+  },
+  inducao: {
+    src: '/images/technologies/inducao.png',
+    alt: 'Fornos de indução Hormesa em operação, vazamento de metal',
+    sourcePath: 'HORMESA - JUNG/material/FORNO INDUÇÃO/capa Forno Indução Hormesa.png',
   },
 };
 

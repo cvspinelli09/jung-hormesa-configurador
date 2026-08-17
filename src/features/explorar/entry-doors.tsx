@@ -30,7 +30,7 @@ export function EntryDoors({ activeMode }: { activeMode: ExploreMode | null }) {
           {t.home.doors.items.map((door) => {
             const Icon = DOOR_ICONS[door.id as ExploreMode];
             return (
-              <Link key={door.id} href={`/explorar?modo=${door.id}#modo`} scroll={false}>
+              <Link key={door.id} href={`/explorar?modo=${door.id}#modo`} scroll={false} className="no-underline">
                 <div
                   data-active={activeMode === door.id}
                   className="group relative min-h-[190px] overflow-hidden rounded-xl border border-slate-200 bg-white p-5 transition-all duration-200 hover:-translate-y-1 hover:border-slate-300 hover:shadow-lg data-[active=true]:-translate-y-1 data-[active=true]:border-slate-300 data-[active=true]:shadow-lg"

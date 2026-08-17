@@ -37,13 +37,13 @@ export function ExplorarHero() {
           <div className="mt-8 flex flex-wrap gap-3">
             <Link
               href="/explorar?modo=tecnologias#tecnologias"
-              className="inline-flex items-center justify-center rounded-md bg-[#c22f32] px-5 py-3 text-sm font-semibold text-white transition hover:bg-[#a9272a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400"
+              className="inline-flex items-center justify-center rounded-md bg-[#c22f32] px-5 py-3 text-sm font-semibold text-white no-underline transition hover:bg-[#a9272a] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-red-400"
             >
               {t.home.hero.ctaPrimary}
             </Link>
             <Link
               href="#tecnologias"
-              className="inline-flex items-center justify-center rounded-md border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white backdrop-blur-sm transition hover:bg-white/10"
+              className="inline-flex items-center justify-center rounded-md border border-white/20 bg-white/5 px-5 py-3 text-sm font-semibold text-white no-underline backdrop-blur-sm transition hover:bg-white/10"
             >
               {t.home.hero.ctaSecondary}
             </Link>
