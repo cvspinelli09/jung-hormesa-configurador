@@ -166,6 +166,117 @@ export const pt = {
     summaryTitle: 'Resumo da configuração',
     selectCombination: 'Selecione uma combinação',
   },
+  fmtPage: {
+    hero: {
+      title: 'FMT — Fornos Torre para Alumínio',
+      subtitle:
+        'Alta eficiência térmica, baixo consumo, mínima perda metálica e operação contínua — para grandes volumes de alumínio.',
+    },
+    highlights: {
+      fusion: { value: 'Até 5.000 kg/h', label: 'Fusão' },
+      holding: { value: 'Até 20.000 kg', label: 'Holding' },
+      sideWell: { value: 'Até 2.000 kg/h', label: 'Side well para cavacos' },
+      efficiency: { value: '>98,5%', label: 'Eficiência metálica' },
+      efficiencyNote: 'Valor documentado pelo fabricante para as condições de referência da fonte — não é uma promessa universal para qualquer condição de operação.',
+    },
+    howItWorks: {
+      title: 'Como funciona',
+      steps: ['Carregamento', 'Pré-aquecimento', 'Fusão', 'Holding', 'Vazamento'],
+      description:
+        'A geometria da torre mantém a carga suspensa no eixo enquanto os gases quentes do processo sobem por ela. Isso seca e pré-aquece o material antes de chegar à região de fusão — em parte, já semifundido — reduzindo a demanda sobre o queimador de fusão e melhorando a eficiência energética do conjunto.',
+      recuperationNote: 'Recuperação térmica pelos próprios gases do processo, não um sistema de recuperação separado.',
+    },
+    models: {
+      title: 'Modelos padronizados',
+      subtitle: 'Os quatro modelos abaixo cobrem a grande maioria das aplicações industriais.',
+      selectPrompt: 'Selecione um modelo',
+      specs: {
+        fusionRate: 'Taxa de fusão',
+        holdingCapacity: 'Capacidade de manutenção',
+        meltEfficiency: 'Eficiência metálica',
+        bathTemperature: 'Temperatura do banho',
+        totalBurnerPower: 'Potência total dos queimadores',
+        installedPower: 'Potência elétrica instalada',
+        tappingHeight: 'Altura de vazamento',
+        weight: 'Peso do forno (com refratário)',
+        noiseLevel: 'Nível de ruído',
+        loadingUnit: 'Unidade de carregamento',
+        discharge: 'Retirada de metal',
+      },
+    },
+    special: {
+      title: 'Configurações especiais',
+      body: 'Além dos modelos padronizados, a FMT desenvolve configurações especiais com capacidade de fusão de até 5.000 kg/h, holding de até 20.000 kg e side wells para processamento de cavacos de até 2.000 kg/h.',
+      note: 'Essas configurações são dimensionadas sob avaliação técnica — não formam um modelo de catálogo novo.',
+      cta: 'Falar sobre dimensionamento especial',
+      checkTitle: 'Sua necessidade está dentro de um modelo padronizado?',
+      fusionInputLabel: 'Fusão desejada (kg/h)',
+      holdingInputLabel: 'Holding desejado (kg)',
+      chipsCheckboxLabel: 'Preciso processar cavacos (side well)',
+      resultStandard: 'Sua necessidade está coberta por um dos modelos padronizados — veja os modelos acima.',
+      resultSpecial: 'FMT — configuração especial sob dimensionamento',
+      resultBeyondEnvelope: 'Essa necessidade está fora do envelope conhecido da família nesta etapa — fale com a engenharia para avaliação direta.',
+    },
+    subsystems: {
+      title: 'Tecnologia e subsistemas',
+      subtitle: 'Principais subsistemas da linha FMT — descrição sintética, sem esgotar a documentação técnica completa.',
+      items: {
+        tower: {
+          title: 'Torre de pré-aquecimento',
+          description: 'Geometria cônica mantém a carga suspensa, aquecida pelos gases quentes provenientes da câmara de manutenção antes da fusão.',
+        },
+        meltingChamber: {
+          title: 'Câmara de fusão',
+          description: 'Recebe o material já pré-aquecido/semifundido vindo da torre; o queimador principal completa a fusão.',
+        },
+        holdingChamber: {
+          title: 'Câmara de holding/manutenção',
+          description: 'Mantém o metal fundido em temperatura estável, com medição contínua da temperatura do banho.',
+        },
+        burners: {
+          title: 'Sistema de queimadores',
+          description: 'Queimadores a ar frio (componentes Kromschröder), controle da relação ar/gás, tecnologia low-NOx e supervisão individual de chama por ionização.',
+        },
+        gasHood: {
+          title: 'Coifa de gases',
+          description: 'Porta hidráulica integrada ao carregamento — abre durante o carregamento e fecha em seguida para reduzir perda térmica; isolamento refratário e termopar de temperatura dos gases.',
+        },
+        damper: {
+          title: 'Abafador de calor',
+          description: 'Atua conforme a temperatura dos gases e a presença/ausência de material (por detecção a laser, quando configurada), retendo calor quando necessário.',
+        },
+        hydraulicDoors: {
+          title: 'Portas hidráulicas',
+          description: 'Fechamento hidráulico com encaixe macho/fêmea e corda de vedação de alta temperatura — reduz entrada de ar e formação de coríndon no refratário.',
+        },
+        tiltingSystem: {
+          title: 'Sistema basculante',
+          description: 'Cilindro hidráulico para vazamento, bico de vazamento curto com proteção térmica e recurso manual de emergência.',
+        },
+        loadingUnit: {
+          title: 'Unidade de carregamento (elevador)',
+          description: 'Acionamento por corrente, com proteção contra ruptura, proteção contra transbordamento e bloqueio de acesso durante a operação.',
+        },
+        automation: {
+          title: 'Automação e controle',
+          description: 'CLP Siemens S7-1500, TIA Portal, IHM touch 12", comunicação Profinet, acesso remoto via VPN, curvas de aquecimento e monitoramento de consumo de gás.',
+        },
+      },
+      applicationsTitle: 'Aplicações',
+      applications: [
+        'Ligas de alumínio',
+        'Lingotes',
+        'Retornos de processo',
+        'Carga compatível com o processo da torre',
+        'Cavacos, quando utilizado o side well apropriado',
+      ],
+      applicationsNote: 'A compatibilidade depende do tipo e da preparação da carga — não qualquer sucata ou cavaco pode ser processado sem avaliação técnica.',
+    },
+    reports: {
+      title: 'Relatórios e Indústria 4.0',
+      description: 'Acompanhamento de utilização de capacidade, pesos carregados, quantidade retirada, temperaturas e consumo energético, por turno, dia, mês ou ano.',
+    },
+  },
   compatibility: {
     documented: {
       title: 'Configuração documentada',

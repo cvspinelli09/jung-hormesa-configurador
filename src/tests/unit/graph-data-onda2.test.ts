@@ -266,15 +266,36 @@ describe('Fundação de dados — Onda 2 (Fornos Revérberos: HORSC / SH-HOR-SSS
       expect(torre?.kind).toBe('portfolio');
     });
 
-    it('cadastra os 4 Equipments confirmados (2 tilting com cotação completa, 2 static só dimensões)', () => {
-      expect(torreFmtEquipments).toHaveLength(4);
+    it('cadastra os 6 Equipments confirmados (4 modelos comerciais ativos tilting + 2 static só dimensões)', () => {
+      expect(torreFmtEquipments).toHaveLength(6);
       expect(torreFmtEquipments.map((e) => e.id).sort()).toEqual([
+        'torre-fmt-1000-2000-tilting',
         'torre-fmt-1500-3000-static',
         'torre-fmt-1500-3000-tilting',
         'torre-fmt-3000-6000-static',
         'torre-fmt-3000-6000-tilting',
+        'torre-fmt-750-1500-tilting',
       ]);
       expect(torreFmtEquipments.every((e) => e.technologyId === 'torre-fmt')).toBe(true);
+    });
+
+    it('os 4 modelos comerciais ativos (750/1500, 1000/2000, 1500/3000, 3000/6000) são todos tilting', () => {
+      const activeModelIds = [
+        'torre-fmt-750-1500-tilting',
+        'torre-fmt-1000-2000-tilting',
+        'torre-fmt-1500-3000-tilting',
+        'torre-fmt-3000-6000-tilting',
+      ];
+      for (const id of activeModelIds) {
+        const equipment = torreFmtEquipments.find((e) => e.id === id);
+        expect(equipment).toBeDefined();
+        expect(equipment?.constructionVariant).toBe('tilting');
+      }
+    });
+
+    it('não cadastra nenhum Equipment do modelo 500/1000 (decisão de produto: existe na planilha-fonte, mas não é modelo ativo)', () => {
+      expect(torreFmtEquipments.some((e) => e.id.includes('500-1000'))).toBe(false);
+      expect(torreFmtEquipments.some((e) => (e.modelCode ?? '').includes('500/1000'))).toBe(false);
     });
 
     it('não usa "FMT C 1000" como modelCode/id de nenhum Equipment de forno (identidade ambígua, não resolvida)', () => {
@@ -295,8 +316,8 @@ describe('Fundação de dados — Onda 2 (Fornos Revérberos: HORSC / SH-HOR-SSS
         expect(torreFmtEquipments.every((e) => e.constructionVariant === 'tilting' || e.constructionVariant === 'static')).toBe(true);
       });
 
-      it('existem exatamente 2 registros de cada variante construtiva', () => {
-        expect(torreFmtEquipments.filter((e) => e.constructionVariant === 'tilting')).toHaveLength(2);
+      it('existem 4 registros tilting (modelos ativos) e 2 static', () => {
+        expect(torreFmtEquipments.filter((e) => e.constructionVariant === 'tilting')).toHaveLength(4);
         expect(torreFmtEquipments.filter((e) => e.constructionVariant === 'static')).toHaveLength(2);
       });
     });
@@ -480,16 +501,18 @@ describe('Fundação de dados — Onda 2 (Fornos Revérberos: HORSC / SH-HOR-SSS
         }
       });
 
-      it('exatamente as 4 combinações com Equipment cadastrado têm equipmentId preenchido (as demais 21 não)', () => {
+      it('exatamente as 6 combinações com Equipment cadastrado têm equipmentId preenchido (as demais 19 não)', () => {
         const matrix = torre()?.capacityMatrix ?? [];
         const withEquipment = matrix.filter((m) => m.equipmentId);
         expect(withEquipment.map((m) => m.equipmentId).sort()).toEqual([
+          'torre-fmt-1000-2000-tilting',
           'torre-fmt-1500-3000-static',
           'torre-fmt-1500-3000-tilting',
           'torre-fmt-3000-6000-static',
           'torre-fmt-3000-6000-tilting',
+          'torre-fmt-750-1500-tilting',
         ]);
-        expect(matrix.filter((m) => !m.equipmentId)).toHaveLength(21);
+        expect(matrix.filter((m) => !m.equipmentId)).toHaveLength(19);
       });
 
       it('só as 2 combinações tilting vinculadas a Equipment têm ficha técnica comercial completa (potência/consumo) no Equipment referenciado', () => {

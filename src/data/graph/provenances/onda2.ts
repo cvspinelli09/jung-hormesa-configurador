@@ -223,6 +223,53 @@ export const PROVENANCE_ONDA2 = {
       'Recycling Industry citadas como principais indústrias atendidas — não cita HPDC nem GDC ' +
       'nominalmente.',
   },
+  TORRE_EXCEL_MODEL_SPECS_2026: {
+    sourceDocument: 'HORMESA - JUNG/OFERTAS/FORNOS TORRE FMT HORMESA/tabela especificações de variados modelos FMT.xlsx',
+    section:
+      'Planilha comparativa dos 5 modelos da linha (500/1000, 750/1500, 1000/2000, 1500/3000, ' +
+      '3000/6000) — capacidade, queimadores, potência, consumo, elevador, carrinho, pintura padrão',
+    confidence: 'primary',
+    note:
+      'Fonte tabular com células mescladas — valores "iguais à célula de origem" foram lidos ' +
+      'explicitamente célula a célula, nunca presumidos como ausentes por causa do merge. O modelo ' +
+      '"500/1000" (fixo, não basculante) existe nesta planilha, mas NÃO é apresentado como modelo ' +
+      'comercial ativo nesta etapa (decisão de produto, não lacuna de dado) — ver dataGap da ' +
+      'Technology torre-fmt. Dimensões/volume/peso do carrinho para os modelos 1500/3000 e 3000/6000 ' +
+      'estão genuinamente vazios nesta planilha (não é artefato de merge) — gap real de dado.',
+  },
+  TORRE_HONDA_1000_2000_PROPOSAL_2025: {
+    sourceDocument:
+      'HORMESA - JUNG/OFERTAS/FORNOS TORRE FMT HORMESA/HONDA AUTOMOVEIS- Forno Torre 1000-2000 - 000863.v0 - 2025.docx',
+    section:
+      'Proposta técnica nº 000863.v0 (2025), "Forno Tipo Torre 1000kg/h + 2000 kg espera ' +
+      'basculante" — descrição tecnológica completa, subsistemas, ficha técnica, automação e opcionais',
+    confidence: 'primary',
+    note:
+      'Fonte primária da descrição de funcionamento (torre cônica, pré-aquecimento, coifa/abafador, ' +
+      'portas hidráulicas, sistema basculante, queimadores, elevador, automação Siemens S7-1500/TIA ' +
+      'Portal). Dados comerciais (preço, condições de pagamento, validade, dados do cliente) ' +
+      'deliberadamente NÃO importados para o grafo. ATENÇÃO — inconsistência documental: a seção de ' +
+      'preço do mesmo documento rotula o equipamento como "Forno tipo Torre FMT Hormesa 750/1500, ' +
+      'basculante", enquanto capa, descrição e ficha técnica inteira (870 kW, elevador FMT C500, ' +
+      'FMT C500 = 500 kg) são inequivocamente do 1000/2000 — tratado como erro de template/cotação ' +
+      'anterior não atualizada, NÃO usado para redefinir o modelo técnico. Consumo declarado (fusão ' +
+      '<60 m³/t, espera <4 m³/(h·t)) diverge em unidade do valor em kWh/t da mesma coluna na planilha ' +
+      'comparativa (TORRE_EXCEL_MODEL_SPECS_2026) — não reconciliado, não publicado na interface ' +
+      'principal (ver dataGap).',
+  },
+  TORRE_CAPABILITY_ENVELOPE_HUMAN_CONFIRMED_2026: {
+    sourceDocument: 'validação humana direta — Cristian, sessão de 2026-08-17 (evolução da família FMT no Beta v1)',
+    section: 'Envelope tecnológico máximo da família FMT, para comunicação institucional (não modelo comercial)',
+    confidence: 'human_confirmed',
+    note:
+      'Confirma que a FMT desenvolve configurações especiais além dos 4 modelos padronizados ativos ' +
+      '(750/1500, 1000/2000, 1500/3000, 3000/6000): fusão até 5.000 kg/h, holding/manutenção até ' +
+      '20.000 kg, side well para cavacos até 2.000 kg/h. Estes números NÃO geram modelo comercial, ' +
+      'ficha técnica, combinação intermediária ou tabela comparativa — servem só para comunicar o ' +
+      'envelope máximo da família. Superam explicitamente a leitura anterior de holding "5t–30t" ' +
+      '(ver TORRE_SHAFT_FURNACE_FMT_HE) como valor público a apresentar; a leitura de 30t permanece ' +
+      'registrada só como dataGap interno pendente de validação, nunca exibida na interface.',
+  },
   TORRE_STATIC_SIDEWELL_PUMP_HUMAN_CONFIRMED: {
     sourceDocument: 'validação humana direta — Cristian, sessão de 2026-08-16 (Fundação de Dados, Onda 2, investigação Forno Torre)',
     section: 'Complemento de domínio sobre Side Well, tapping system e compatibilidade static+Side Well+bomba, registrado nesta sessão',

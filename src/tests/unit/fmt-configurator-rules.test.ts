@@ -52,10 +52,10 @@ describe('FMT — regras static/tilting/tapping/side well/transfer pump', () => 
     expect(sideWell?.compatibleConstructionVariants).toEqual([]);
   });
 
-  it('só 4 das 25 combinações da matriz têm equipmentId (ficha técnica comercial completa) — 2 tilting + 2 static', () => {
+  it('só 6 das 25 combinações da matriz têm equipmentId (ficha técnica comercial completa) — 4 tilting (modelos ativos) + 2 static', () => {
     const withEquipment = torreFmtCapacityMatrix.filter((o) => o.equipmentId);
-    expect(withEquipment).toHaveLength(4);
-    expect(withEquipment.filter((o) => o.constructionVariant === 'tilting')).toHaveLength(2);
+    expect(withEquipment).toHaveLength(6);
+    expect(withEquipment.filter((o) => o.constructionVariant === 'tilting')).toHaveLength(4);
     expect(withEquipment.filter((o) => o.constructionVariant === 'static')).toHaveLength(2);
   });
 });

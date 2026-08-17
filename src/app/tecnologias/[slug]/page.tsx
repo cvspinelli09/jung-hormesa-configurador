@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { technologyFamilies } from '@/data/technology-families';
 import { buildTechnologyFamilyData } from '@/features/technology/build-family-data';
 import { TechnologyPageTemplate } from '@/features/technology/technology-page-template';
+import { FmtPage } from '@/features/technology/fmt/fmt-page';
 
 type Params = { slug: string };
 
@@ -28,6 +29,12 @@ export default async function TechnologyPage({ params }: { params: Promise<Param
 
   if (!data) {
     notFound();
+  }
+
+  // A FMT tem página dedicada (ver features/technology/fmt/) — as outras 5 famílias continuam
+  // no template genérico, intocado.
+  if (slug === 'torre-fmt') {
+    return <FmtPage />;
   }
 
   return <TechnologyPageTemplate data={data} />;

@@ -167,6 +167,117 @@ export const en = {
     summaryTitle: 'Configuration summary',
     selectCombination: 'Select a combination',
   },
+  fmtPage: {
+    hero: {
+      title: 'FMT — Aluminium Tower Furnaces',
+      subtitle:
+        'High thermal efficiency, low consumption, minimal metal loss and continuous operation — for large volumes of aluminium.',
+    },
+    highlights: {
+      fusion: { value: 'Up to 5,000 kg/h', label: 'Melting' },
+      holding: { value: 'Up to 20,000 kg', label: 'Holding' },
+      sideWell: { value: 'Up to 2,000 kg/h', label: 'Side well for swarf' },
+      efficiency: { value: '>98.5%', label: 'Metal recovery' },
+      efficiencyNote: 'Value documented by the manufacturer for the source’s reference conditions — not a universal promise for any operating condition.',
+    },
+    howItWorks: {
+      title: 'How it works',
+      steps: ['Loading', 'Preheating', 'Melting', 'Holding', 'Tapping'],
+      description:
+        'The tower’s geometry keeps the charge suspended in the shaft while hot process gases rise through it. This dries and preheats the material before it reaches the melting region — partly already semi-molten — reducing the demand on the melting burner and improving the overall energy efficiency.',
+      recuperationNote: 'Thermal recovery from the process’ own gases, not a separate recovery system.',
+    },
+    models: {
+      title: 'Standard models',
+      subtitle: 'The four models below cover the vast majority of industrial applications.',
+      selectPrompt: 'Select a model',
+      specs: {
+        fusionRate: 'Melting rate',
+        holdingCapacity: 'Holding capacity',
+        meltEfficiency: 'Metal recovery',
+        bathTemperature: 'Bath temperature',
+        totalBurnerPower: 'Total burner power',
+        installedPower: 'Installed electrical power',
+        tappingHeight: 'Tapping height',
+        weight: 'Furnace weight (with refractory)',
+        noiseLevel: 'Noise level',
+        loadingUnit: 'Loading unit',
+        discharge: 'Metal discharge',
+      },
+    },
+    special: {
+      title: 'Special configurations',
+      body: 'Beyond the standard models, FMT develops special configurations with melting capacity up to 5,000 kg/h, holding up to 20,000 kg and side wells for swarf processing up to 2,000 kg/h.',
+      note: 'These configurations are engineered under technical evaluation — they don’t form a new catalog model.',
+      cta: 'Discuss special sizing',
+      checkTitle: 'Does your need fit a standard model?',
+      fusionInputLabel: 'Desired melting rate (kg/h)',
+      holdingInputLabel: 'Desired holding (kg)',
+      chipsCheckboxLabel: 'I need to process swarf (side well)',
+      resultStandard: 'Your need is covered by one of the standard models — see the models above.',
+      resultSpecial: 'FMT — special configuration under sizing',
+      resultBeyondEnvelope: 'This need is outside the family’s known envelope at this stage — talk to engineering for a direct evaluation.',
+    },
+    subsystems: {
+      title: 'Technology and subsystems',
+      subtitle: 'Main subsystems of the FMT line — synthetic description, not the full technical documentation.',
+      items: {
+        tower: {
+          title: 'Preheating tower',
+          description: 'Conical geometry keeps the charge suspended, heated by hot gases from the holding chamber before melting.',
+        },
+        meltingChamber: {
+          title: 'Melting chamber',
+          description: 'Receives material already preheated/semi-molten from the tower; the main burner completes the melt.',
+        },
+        holdingChamber: {
+          title: 'Holding chamber',
+          description: 'Keeps the molten metal at a stable temperature, with continuous bath temperature measurement.',
+        },
+        burners: {
+          title: 'Burner system',
+          description: 'Cold-air burners (Kromschröder components), air/gas ratio control, low-NOx technology and individual ionization-based flame supervision.',
+        },
+        gasHood: {
+          title: 'Gas hood',
+          description: 'Hydraulic door integrated with loading — opens during loading and closes afterward to reduce heat loss; refractory insulation and gas temperature thermocouple.',
+        },
+        damper: {
+          title: 'Heat damper',
+          description: 'Operates based on gas temperature and the presence/absence of material (via laser detection, when configured), retaining heat when needed.',
+        },
+        hydraulicDoors: {
+          title: 'Hydraulic doors',
+          description: 'Hydraulic closing with male/female interlock and heat-resistant sealing rope — reduces air ingress and corundum formation in the refractory.',
+        },
+        tiltingSystem: {
+          title: 'Tilting system',
+          description: 'Hydraulic cylinder for pouring, short pouring spout with thermal shield and a manual emergency lowering feature.',
+        },
+        loadingUnit: {
+          title: 'Loading unit (elevator)',
+          description: 'Chain-driven, with break-protection, overflow protection and an access lock during operation.',
+        },
+        automation: {
+          title: 'Automation and control',
+          description: 'Siemens S7-1500 PLC, TIA Portal, 12" touch HMI, Profinet communication, remote VPN access, heating curves and gas consumption monitoring.',
+        },
+      },
+      applicationsTitle: 'Applications',
+      applications: [
+        'Aluminium alloys',
+        'Ingots',
+        'Process returns',
+        'Charge compatible with the tower process',
+        'Swarf, when the appropriate side well is used',
+      ],
+      applicationsNote: 'Compatibility depends on the type and preparation of the charge — not any scrap or swarf can be processed without technical evaluation.',
+    },
+    reports: {
+      title: 'Reporting and Industry 4.0',
+      description: 'Tracking of capacity utilization, loaded weights, withdrawn quantity, temperatures and energy consumption, by shift, day, month or year.',
+    },
+  },
   compatibility: {
     documented: {
       title: 'Documented configuration',

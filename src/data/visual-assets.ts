@@ -53,3 +53,44 @@ export const technologyVisualAssets: Partial<Record<string, TechnologyVisualAsse
 export function getTechnologyVisualAsset(slug: string) {
   return technologyVisualAssets[slug];
 }
+
+/**
+ * Assets técnicos adicionais usados só na página dedicada da FMT
+ * (`src/features/technology/fmt/`). Nenhuma distorção aplicada — proporção original preservada
+ * via `next/image` (`width`/`height` intrínsecos + `object-contain`/`object-cover` conforme o
+ * caso). `heroTilting` tem fundo transparente na fonte — nunca compor com fundo branco forçado.
+ */
+export const fmtDetailAssets = {
+  heroTilting: {
+    src: '/images/technologies/fmt/hero-tilting.png',
+    alt: 'Forno Torre FMT basculante, vista frontal',
+    sourcePath: 'HORMESA - JUNG/material/FORNO TORRE/tilted_front_no_background_orange.png',
+    transparentBackground: true,
+    width: 1095,
+    height: 1144,
+  },
+  howItWorks: {
+    src: '/images/technologies/fmt/how-it-works.png',
+    alt: 'Corte técnico do Forno Torre FMT mostrando o fluxo térmico e a carga na torre',
+    sourcePath: 'HORMESA - JUNG/material/FORNO TORRE/stack_cross_rodas_fundo_branco.png',
+    transparentBackground: false,
+    width: 500,
+    height: 500,
+  },
+  subsystemsDetail: {
+    src: '/images/technologies/fmt/subsystems-detail.png',
+    alt: 'Detalhe construtivo interno do Forno Torre FMT',
+    sourcePath: 'HORMESA - JUNG/material/FORNO TORRE/transparent_pocket_1.png',
+    transparentBackground: false,
+    width: 1112,
+    height: 1074,
+  },
+  gasHoodBaffle: {
+    src: '/images/technologies/fmt/gas-hood-baffle.png',
+    alt: 'Coifa de gases e abafador de calor do Forno Torre FMT',
+    sourcePath: 'HORMESA - JUNG/material/FORNO TORRE/waste gas hood and baffle.png',
+    transparentBackground: false,
+    width: 248,
+    height: 777,
+  },
+} as const;

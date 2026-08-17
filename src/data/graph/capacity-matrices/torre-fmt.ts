@@ -32,9 +32,9 @@ type CapacityRow = {
 
 // Fonte: material/FORNO TORRE/Kippofen Abmaße-0000_TILTING MODELS.PDF
 const tiltingRows: CapacityRow[] = [
-  { fusao: 750, manutencao: 1500, A: 7190, B: 3475, C: 2940, D: 750, E: 5958, F: 500 },
+  { fusao: 750, manutencao: 1500, A: 7190, B: 3475, C: 2940, D: 750, E: 5958, F: 500, equipmentId: 'torre-fmt-750-1500-tilting' },
   { fusao: 1000, manutencao: 1500, A: 7190, B: 3475, C: 2940, D: 750, E: 5958, F: 560 },
-  { fusao: 1000, manutencao: 2000, A: 7190, B: 3795, C: 3260, D: 750, E: 5958, F: 560 },
+  { fusao: 1000, manutencao: 2000, A: 7190, B: 3795, C: 3260, D: 750, E: 5958, F: 560, equipmentId: 'torre-fmt-1000-2000-tilting' },
   { fusao: 1500, manutencao: 2000, A: 7190, B: 3995, C: 3460, D: 750, E: 5958, F: 630 },
   { fusao: 1500, manutencao: 3000, A: 7190, B: 4525, C: 3990, D: 750, E: 5958, F: 630, equipmentId: 'torre-fmt-1500-3000-tilting' },
   { fusao: 2000, manutencao: 1500, A: 7190, B: 3675, C: 3140, D: 950, E: 6158, F: 710 },

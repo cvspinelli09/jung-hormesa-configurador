@@ -317,6 +317,44 @@ const rawTechnologies: Technology[] = [
           'corrigido automaticamente.',
         provenance: PROVENANCE_ONDA2.TORRE_CATALOGO_INFORMATIVO_FMT_C1000,
       },
+      {
+        description:
+          'O modelo "500/1000" (fixo, não basculante) existe na planilha comparativa de modelos ' +
+          '(TORRE_EXCEL_MODEL_SPECS_2026), com ficha técnica própria completa. Decisão de produto ' +
+          '(não lacuna de dado): este modelo permanece deliberadamente sem `Equipment` cadastrado — ' +
+          'não deve ser apresentado nem recomendado comercialmente nesta etapa.',
+        provenance: PROVENANCE_ONDA2.TORRE_EXCEL_MODEL_SPECS_2026,
+      },
+      {
+        description:
+          'Consumo de energia do modelo 1000/2000 diverge em UNIDADE entre fontes: proposta técnica ' +
+          'Honda (TORRE_HONDA_1000_2000_PROPOSAL_2025) declara fusão <60 m³/t e espera <4 m³/(h·t) ' +
+          '(volume de gás); a planilha comparativa (TORRE_EXCEL_MODEL_SPECS_2026), mesma coluna, ' +
+          'declara <630 kWh/t (fusão) e <42 kWh/t (espera). Não reconciliado — nenhum valor de ' +
+          'consumo específico deste modelo é exposto na interface principal até validação humana; ' +
+          'ambos os valores ficam preservados apenas nesta nota, nunca em `capacityProfile`.',
+        provenance: PROVENANCE_ONDA2.TORRE_HONDA_1000_2000_PROPOSAL_2025,
+      },
+      {
+        description:
+          'A seção comercial (preço) da proposta técnica Honda rotula o equipamento como "Forno ' +
+          'tipo Torre FMT Hormesa 750/1500, basculante", enquanto capa, descrição tecnológica e ' +
+          'ficha técnica inteira do mesmo documento são inequivocamente do modelo 1000/2000 (870 kW, ' +
+          'elevador FMT C500). Tratado como erro documental (provável reaproveitamento de template ' +
+          'de cotação anterior) — a seção comercial da proposta NÃO foi usada para redefinir o ' +
+          'modelo técnico do Equipment `torre-fmt-1000-2000-tilting`.',
+        provenance: PROVENANCE_ONDA2.TORRE_HONDA_1000_2000_PROPOSAL_2025,
+      },
+      {
+        description:
+          'Envelope máximo de holding/manutenção da família: a leitura documental anterior ' +
+          '(TORRE_SHAFT_FURNACE_FMT_HE) registra faixa "5t–30t"; a validação humana direta desta ' +
+          'etapa (TORRE_CAPABILITY_ENVELOPE_HUMAN_CONFIRMED_2026) define 20.000 kg como valor ' +
+          'público a comunicar para configurações especiais. O valor de 30t permanece registrado ' +
+          'apenas como referência interna pendente de validação — nunca exibido na interface (ver ' +
+          '`FMT_CAPABILITY_ENVELOPE` em `data/graph/fmt-capability-envelope.ts`).',
+        provenance: PROVENANCE_ONDA2.TORRE_CAPABILITY_ENVELOPE_HUMAN_CONFIRMED_2026,
+      },
     ],
     options: [
       {
