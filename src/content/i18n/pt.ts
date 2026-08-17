@@ -13,6 +13,11 @@ export const pt = {
     switchToEn: 'English',
     switchToPt: 'Português',
   },
+  nav: {
+    home: 'Início',
+    solutions: 'Soluções',
+    contact: 'Contato',
+  },
   home: {
     hero: {
       title: 'Encontre a solução certa para o seu processo de fundição',

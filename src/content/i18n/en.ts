@@ -14,6 +14,11 @@ export const en = {
     switchToEn: 'English',
     switchToPt: 'Português',
   },
+  nav: {
+    home: 'Home',
+    solutions: 'Solutions',
+    contact: 'Contact',
+  },
   home: {
     hero: {
       title: 'Find the right solution for your foundry process',

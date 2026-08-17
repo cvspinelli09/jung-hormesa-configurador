@@ -16,18 +16,17 @@ import { useT } from '@/content/i18n/locale-context';
 const LOGO_WIDTH = 411;
 const LOGO_HEIGHT = 182;
 
-const NAV_LINKS = [
-  { href: '/', label: 'Início' },
-  { href: '/como-funciona', label: 'Como funciona' },
-  { href: '/diagnostico', label: 'Diagnóstico' },
-  { href: '/solucoes', label: 'Soluções' },
-  { href: '/sobre', label: 'Sobre' },
-  { href: '/contato', label: 'Contato' },
-];
-
 export function SiteHeader() {
   const [menuOpen, setMenuOpen] = useState(false);
   const t = useT();
+
+  // Navegação principal simplificada — /como-funciona, /diagnostico e /sobre continuam
+  // funcionando como rotas, só saíram do menu. "Soluções"/"Solutions" aponta para /explorar.
+  const navLinks = [
+    { href: '/', label: t.nav.home },
+    { href: '/explorar', label: t.nav.solutions },
+    { href: '/contato', label: t.nav.contact },
+  ];
 
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
@@ -39,12 +38,12 @@ export function SiteHeader() {
             width={LOGO_WIDTH}
             height={LOGO_HEIGHT}
             priority
-            className="h-8 w-auto sm:h-10"
+            className="h-8 w-auto sm:h-18"
           />
         </Link>
 
         <nav className="hidden gap-6 md:flex" aria-label="Navegação principal">
-          {NAV_LINKS.map((link) => (
+          {navLinks.map((link) => (
             <Link
               key={link.href}
               href={link.href}
@@ -53,12 +52,6 @@ export function SiteHeader() {
               {link.label}
             </Link>
           ))}
-          <Link
-            href="/explorar"
-            className="text-sm font-medium text-primary transition-colors hover:text-primary/80"
-          >
-            {t.header.exploreLink}
-          </Link>
         </nav>
 
         <div className="ml-auto flex items-center gap-2 md:ml-0">
@@ -84,7 +77,7 @@ export function SiteHeader() {
           className="border-t border-border bg-background md:hidden"
         >
           <Container className="flex flex-col py-2">
-            {NAV_LINKS.map((link) => (
+            {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
@@ -94,13 +87,6 @@ export function SiteHeader() {
                 {link.label}
               </Link>
             ))}
-            <Link
-              href="/explorar"
-              onClick={() => setMenuOpen(false)}
-              className="rounded-md px-2 py-3 text-sm font-medium text-primary hover:bg-muted"
-            >
-              {t.header.exploreLink}
-            </Link>
             <LanguageSwitcher className="flex gap-1 px-2 py-2" />
           </Container>
         </nav>
