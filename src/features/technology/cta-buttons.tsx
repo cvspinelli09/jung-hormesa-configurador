@@ -8,14 +8,20 @@ export function CtaButtons() {
 
   return (
     <div className="flex flex-wrap gap-3">
-      <Button nativeButton={false} render={<Link href="/contato">{t.cta.requestReview}</Link>} />
+      <Button
+        className="font-semibold"
+        nativeButton={false}
+        render={<Link href="/contato">{t.cta.requestReview}</Link>}
+      />
       <Button
         variant="outline"
+        className="font-semibold"
         nativeButton={false}
         render={<Link href="/contato">{t.cta.sendProcessData}</Link>}
       />
       <Button
         variant="outline"
+        className="font-semibold"
         nativeButton={false}
         render={<Link href="/contato">{t.cta.requestQuote}</Link>}
       />

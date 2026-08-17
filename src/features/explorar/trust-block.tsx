@@ -9,7 +9,7 @@ export function TrustBlock() {
     <section className="border-y border-slate-800 bg-[#0b1b2b] py-12 text-white">
       <div className="mx-auto grid max-w-7xl gap-8 px-6 lg:grid-cols-[1.3fr_1fr] lg:items-center lg:px-8">
         <div>
-          <h2 className="text-2xl font-semibold tracking-[-0.02em]">{t.home.trust.title}</h2>
+          <h2 className="font-display text-2xl font-semibold tracking-[-0.025em]">{t.home.trust.title}</h2>
           <p className="mt-3 max-w-2xl text-sm leading-6 text-slate-300">{t.home.trust.description}</p>
         </div>
 

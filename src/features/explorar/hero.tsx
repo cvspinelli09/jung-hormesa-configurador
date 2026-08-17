@@ -28,7 +28,7 @@ export function ExplorarHero() {
             JUNG-HORMESA | CONFIGURADOR TÉCNICO
           </p>
 
-          <h1 className="max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.03em] text-white sm:text-5xl lg:text-6xl">
+          <h1 className="font-display max-w-3xl text-4xl font-semibold leading-[1.05] tracking-[-0.035em] text-white sm:text-5xl lg:text-6xl">
             {t.home.hero.title}
           </h1>
 

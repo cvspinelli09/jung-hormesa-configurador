@@ -13,6 +13,10 @@
   --color-foreground: var(--foreground);
   --font-sans: var(--font-sans);
   --font-mono: var(--font-geist-mono);
+  /* Space Grotesk — só para H1/H2/H3 principais do Beta (classe utilitária `font-display`,
+     aplicada explicitamente onde precisa). Cards/labels/corpo continuam em `--font-heading` /
+     `--font-sans` (IBM Plex Sans) — ver AGENTS do Beta v1, "tipografia". */
+  --font-display: var(--font-display);
   --font-heading: var(--font-sans);
   --color-brand-accent: var(--brand-accent);
   --color-brand-accent-foreground: var(--brand-accent-foreground);

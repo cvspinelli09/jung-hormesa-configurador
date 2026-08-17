@@ -21,7 +21,7 @@ export function EntryDoors({ activeMode }: { activeMode: ExploreMode | null }) {
   return (
     <section className="bg-[#f6f7f9] py-16 sm:py-20">
       <div className="mx-auto max-w-7xl px-6 lg:px-8">
-        <h2 className="text-2xl font-semibold tracking-[-0.02em] text-[#12263f] sm:text-3xl">
+        <h2 className="font-display text-2xl font-semibold tracking-[-0.025em] text-[#12263f] sm:text-3xl">
           {t.home.doors.title}
         </h2>
         <p className="mt-2 text-sm text-slate-600">{t.home.doors.subtitle}</p>

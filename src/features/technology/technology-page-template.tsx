@@ -25,7 +25,7 @@ function formatValue(value: TechnicalValue) {
 function Section({ title, children }: { title: string; children: React.ReactNode }) {
   return (
     <section className="space-y-3 border-t border-border py-8 first:border-t-0 first:pt-0">
-      <h2 className="text-xl font-semibold text-foreground">{title}</h2>
+      <h2 className="font-display text-xl font-semibold tracking-[-0.025em] text-foreground">{title}</h2>
       {children}
     </section>
   );
@@ -89,7 +89,7 @@ export function TechnologyPageTemplate({ data }: { data: TechnologyFamilyData })
 
       {/* 1. Hero técnico */}
       <div className="mt-4 border-b border-border pb-8">
-        <h1 className="text-3xl font-bold tracking-tight text-foreground">{catalog.name}</h1>
+        <h1 className="font-display text-3xl font-bold tracking-[-0.035em] text-foreground">{catalog.name}</h1>
         <p className="mt-2 text-lg text-muted-foreground">{catalog.tagline}</p>
         <p className="mt-1 text-sm text-muted-foreground">{catalog.mainApplication}</p>
       </div>

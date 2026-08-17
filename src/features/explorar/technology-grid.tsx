@@ -16,7 +16,7 @@ export function TechnologyGrid() {
         <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#c22f32]">
           {t.home.technologies.eyebrow}
         </p>
-        <h2 className="mt-3 text-3xl font-semibold tracking-[-0.025em] text-[#12263f] sm:text-4xl">
+        <h2 className="font-display mt-3 text-3xl font-semibold tracking-[-0.025em] text-[#12263f] sm:text-4xl">
           {t.home.technologies.title}
         </h2>
         <p className="mt-4 max-w-2xl text-base leading-7 text-slate-600">{t.home.technologies.subtitle}</p>

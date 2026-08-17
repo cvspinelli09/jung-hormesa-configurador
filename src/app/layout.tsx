@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { Geist, Geist_Mono } from 'next/font/google';
+import { Geist_Mono, IBM_Plex_Sans, Space_Grotesk } from 'next/font/google';
 
 import { SiteFooter } from '@/components/site-footer';
 import { SiteHeader } from '@/components/site-header';
@@ -8,9 +8,19 @@ import { LocaleProvider } from '@/content/i18n/locale-context';
 
 import './globals.css';
 
-const geistSans = Geist({
-  variable: '--font-geist-sans',
+// Tipografia do Beta v1 (ver docs/12_configurador_adaptativo.md) — Space Grotesk para
+// headlines/display, IBM Plex Sans para interface/corpo/dados técnicos. Carregadas via
+// next/font/google (self-hosted no build, sem requisição a CSS externo em runtime).
+const spaceGrotesk = Space_Grotesk({
+  variable: '--font-display',
   subsets: ['latin'],
+  weight: ['500', '600', '700'],
+});
+
+const ibmPlexSans = IBM_Plex_Sans({
+  variable: '--font-sans',
+  subsets: ['latin'],
+  weight: ['400', '500', '600', '700'],
 });
 
 const geistMono = Geist_Mono({
@@ -26,7 +36,10 @@ export const metadata: Metadata = {
 
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
   return (
-    <html lang="pt-BR" className={`${geistSans.variable} ${geistMono.variable} h-full antialiased`}>
+    <html
+      lang="pt-BR"
+      className={`${spaceGrotesk.variable} ${ibmPlexSans.variable} ${geistMono.variable} h-full antialiased`}
+    >
       <body className="flex min-h-full flex-col bg-background text-foreground">
         <LocaleProvider>
           <DiagnosticProvider>
