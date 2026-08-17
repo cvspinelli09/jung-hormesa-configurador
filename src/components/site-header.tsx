@@ -1,14 +1,20 @@
 'use client';
 
 import { Menu, X } from 'lucide-react';
+import Image from 'next/image';
 import Link from 'next/link';
 import { useState } from 'react';
 
 import { Container } from '@/components/container';
 import { Button } from '@/components/ui/button';
 import { LanguageSwitcher } from '@/components/language-switcher';
-import { brandName } from '@/content/copy';
 import { useT } from '@/content/i18n/locale-context';
+
+// Dimensões reais do arquivo-fonte (JUNG-HORMESA-FORNOS-FUNDICAO-LOGO1.jpg) — usadas como
+// width/height intrínsecos do next/image para preservar a proporção; o tamanho visual é
+// controlado só por CSS (h-* + w-auto), nunca esticando o logo.
+const LOGO_WIDTH = 411;
+const LOGO_HEIGHT = 182;
 
 const NAV_LINKS = [
   { href: '/', label: 'Início' },
@@ -26,8 +32,15 @@ export function SiteHeader() {
   return (
     <header className="sticky top-0 z-40 border-b border-border bg-background/95 backdrop-blur">
       <Container className="flex h-16 items-center justify-between gap-4">
-        <Link href="/" className="text-lg font-bold tracking-tight text-primary">
-          {brandName}
+        <Link href="/" className="flex shrink-0 items-center">
+          <Image
+            src="/images/brand/jung-hormesa-logo.jpg"
+            alt="Jung-Hormesa"
+            width={LOGO_WIDTH}
+            height={LOGO_HEIGHT}
+            priority
+            className="h-8 w-auto sm:h-10"
+          />
         </Link>
 
         <nav className="hidden gap-6 md:flex" aria-label="Navegação principal">
