@@ -5,7 +5,7 @@ import { fmtDetailAssets } from '@/data/visual-assets';
 
 export function FmtHero() {
   const t = useT();
-  const asset = fmtDetailAssets.heroTilting;
+  const asset = fmtDetailAssets.heroMain;
 
   return (
     <section className="relative overflow-hidden border-b border-slate-800 bg-[#081522] text-white">
@@ -17,14 +17,14 @@ export function FmtHero() {
           <p className="mt-6 max-w-lg text-base leading-7 text-slate-300 sm:text-lg">{t.fmtPage.hero.subtitle}</p>
         </div>
 
-        <div className="relative mx-auto aspect-square w-full max-w-md">
+        <div className="relative mx-auto aspect-[4/3] w-full max-w-md overflow-hidden rounded-xl">
           <Image
             src={asset.src}
             alt={asset.alt}
             fill
             priority
             sizes="(min-width: 1024px) 40vw, 80vw"
-            className="object-contain"
+            className="object-cover"
           />
         </div>
       </div>

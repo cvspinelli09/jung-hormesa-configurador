@@ -7,7 +7,14 @@ import type { NextConfig } from "next";
 const projectRoot = path.resolve(__dirname);
 
 const nextConfig: NextConfig = {
+  output: "export",
+
+  images: {
+    unoptimized: true,
+  },
+
   outputFileTracingRoot: projectRoot,
+
   turbopack: {
     root: projectRoot,
   },

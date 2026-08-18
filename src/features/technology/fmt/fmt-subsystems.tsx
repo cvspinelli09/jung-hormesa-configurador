@@ -6,8 +6,16 @@ import { useT } from '@/content/i18n/locale-context';
 import { fmtDetailAssets } from '@/data/visual-assets';
 
 const SUBSYSTEM_IMAGES: Partial<Record<string, keyof typeof fmtDetailAssets>> = {
+  tower: 'subsystemTower',
+  meltingChamber: 'subsystemMeltingChamber',
+  holdingChamber: 'subsystemHoldingChamber',
+  burners: 'subsystemBurners',
   gasHood: 'gasHoodBaffle',
-  holdingChamber: 'subsystemsDetail',
+  damper: 'subsystemDamper',
+  hydraulicDoors: 'subsystemHydraulicDoors',
+  tiltingSystem: 'subsystemTiltingSystem',
+  loadingUnit: 'subsystemLoadingUnit',
+  automation: 'subsystemAutomation',
 };
 
 export function FmtSubsystems() {

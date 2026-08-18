@@ -24,10 +24,10 @@ export function FmtPage() {
     <>
       <FmtHero />
       <FmtCapacityHighlights />
+      <FmtSubsystems />
       <FmtHowItWorks />
       <FmtModelSelector />
       <FmtSpecialConfiguration />
-      <FmtSubsystems />
 
       <section className="border-t border-border py-16 sm:py-20">
         <Container className="max-w-3xl">
